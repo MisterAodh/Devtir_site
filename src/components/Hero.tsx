@@ -18,8 +18,9 @@ const Hero = () => {
 
   return (
     <div
+      id="hero-section"
       ref={containerRef}
-      className="relative w-full h-[50vh] min-h-[400px] overflow-hidden cursor-crosshair"
+      className="relative w-full h-svh min-h-[400px] overflow-hidden cursor-crosshair"
       onMouseMove={handleMouseMove}
       onMouseEnter={() => setIsHovering(true)}
       onMouseLeave={() => setIsHovering(false)}
